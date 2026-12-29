@@ -1,0 +1,9 @@
+{
+  "geode": "5.0.0",
+  "gd": { "win": "2.2081", "android": "2.2081", "mac": "2.2081", "ios": "2.2081" },
+  "id": "user.voxel3d",
+  "version": "v1.0.0",
+  "name": "Voxel 3D Builder",
+  "developer": "user",
+  "description": "Build 3D structures from gradient and move triggers."
+}
